@@ -30,7 +30,7 @@
         "whatsapp": "28 99935-9997",
         "recebido": "2026-11-27",
         "agendamento": "2026-11-27",
-        "status": "Agendado"
+        "status": "Finalizado"
     },
     {
         "numero": "H511773-26",
@@ -63,7 +63,7 @@
         "whatsapp": "21994072338",
         "recebido": "2026-11-26",
         "agendamento": "",
-        "status": "Em Andamento"
+        "status": "Comunicado Sys"
     },
     {
         "numero": "H511474-26",
@@ -73,8 +73,8 @@
         "inspetor": "DALMIR",
         "whatsapp": "27 99272-0222",
         "recebido": "2026-11-25",
-        "agendamento": "",
-        "status": "Cobrado Inspetor"
+        "agendamento": "2026-12-02",
+        "status": "Agendado"
     },
     {
         "numero": "H511293-26",
@@ -107,7 +107,7 @@
         "whatsapp": "28 99935-9997",
         "recebido": "2026-11-24",
         "agendamento": "2026-11-27",
-        "status": "Agendado"
+        "status": "Finalizado"
     },
     {
         "numero": "H511110-26",
