@@ -1,5 +1,27 @@
 [
     {
+        "numero": "H514321-26",
+        "companhia": "HDI SEGUROS",
+        "produto": "CONDOMÍNIO 1 A 4",
+        "cidade": "TERESOPOLIS",
+        "inspetor": "BRITO",
+        "whatsapp": "21994072338",
+        "recebido": "2026-12-14",
+        "agendamento": "",
+        "status": "Em Andamento"
+    },
+    {
+        "numero": "H513251-26",
+        "companhia": "HDI SEGUROS",
+        "produto": "RESIDENCIAL",
+        "cidade": "SANTA TERESA",
+        "inspetor": "RONIELI",
+        "whatsapp": "27 99952-4899",
+        "recebido": "2026-12-14",
+        "agendamento": "",
+        "status": "Pendente KM"
+    },
+    {
         "numero": "H513845-26",
         "companhia": "HDI SEGUROS",
         "produto": "EMPRESA >30K",
@@ -7,8 +29,8 @@
         "inspetor": "BRITO",
         "whatsapp": "21994072338",
         "recebido": "2026-12-10",
-        "agendamento": "",
-        "status": "Em Andamento"
+        "agendamento": "2026-12-17",
+        "status": "Agendado"
     },
     {
         "numero": "H513831-26",
@@ -18,8 +40,8 @@
         "inspetor": "VALMIR",
         "whatsapp": "21 99265-2500",
         "recebido": "2026-12-10",
-        "agendamento": "",
-        "status": "Em Andamento"
+        "agendamento": "2026-12-16",
+        "status": "Agendado"
     },
     {
         "numero": "H513587-26",
@@ -30,7 +52,7 @@
         "whatsapp": "21 98825-9400",
         "recebido": "2026-12-09",
         "agendamento": "2026-12-10",
-        "status": "Agendado"
+        "status": "Finalizado"
     },
     {
         "numero": "H513445-26",
